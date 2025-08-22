@@ -1,0 +1,7 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Configuration sensible
+appsettings.json
